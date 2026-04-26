@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+
+# GitHub has a 100MB file limit, so we MUST ignore this file (184MB).
+similarity.pkl
